@@ -1,0 +1,137 @@
+/* Importa a fonte do Google Fonts para um visual mais moderno */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@400;700&display=swap');
+
+:root {
+    --cor-fundo: #121212;
+    --cor-secundaria: #1e1e1e;
+    --cor-texto: #e0e0e0;
+    --cor-borda: #333;
+    --cor-receita: #4CAF50; /* Verde */
+    --cor-despesa: #F44336; /* Vermelho */
+    --cor-botao: #6200EE;
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-height: 100vh;
+}
+
+header {
+    width: 100%;
+    padding: 20px 0;
+    text-align: center;
+    background-color: var(--cor-secundaria);
+    border-bottom: 2px solid var(--cor-borda);
+    margin-bottom: 20px;
+}
+
+main {
+    width: 90%;
+    max-width: 800px;
+    padding: 20px;
+    background-color: var(--cor-secundaria);
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.5);
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.saldo-geral {
+    text-align: center;
+    padding: 15px;
+    background-color: var(--cor-fundo);
+    border-radius: 6px;
+}
+
+#saldo {
+    font-size: 2.5rem;
+    font-weight: 700;
+    color: var(--cor-receita); /* Cor inicial para o saldo */
+    transition: color 0.3s ease;
+}
+
+.formulario h2, .extrato h2 {
+    border-bottom: 1px solid var(--cor-borda);
+    padding-bottom: 10px;
+    margin-bottom: 15px;
+}
+
+form .campo {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+
+input, select {
+    padding: 10px;
+    border: 1px solid var(--cor-borda);
+    border-radius: 4px;
+    background-color: var(--cor-fundo);
+    color: var(--cor-texto);
+    font-size: 1rem;
+}
+
+button {
+    width: 100%;
+    padding: 12px;
+    border: none;
+    border-radius: 4px;
+    background-color: var(--cor-botao);
+    color: white;
+    font-size: 1rem;
+    font-weight: 700;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+button:hover {
+    background-color: #5519b5;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+thead {
+    background-color: var(--cor-fundo);
+}
+
+th, td {
+    padding: 12px;
+    text-align: left;
+    border-bottom: 1px solid var(--cor-borda);
+}
+
+tbody tr:hover {
+    background-color: rgba(255, 255, 255, 0.05);
+}
+
+.receita {
+    color: var(--cor-receita);
+}
+
+.despesa {
+    color: var(--cor-despesa);
+}
+
+footer {
+    width: 100%;
+    text-align: center;
+    padding: 15px 0;
+    margin-top: auto;
+    background-color: var(--cor-secundaria);
+    border-top: 2px solid var(--cor-borda);
+}
